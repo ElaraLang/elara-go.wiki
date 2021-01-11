@@ -1,5 +1,6 @@
-**THIS IS OUTDATED**
-It will be updated soon.
+# THIS IS OUTDATED
+
+It will be updated as soon as the language is finalized.
 
 # Elara Language Specification
 This uses [ANTLR4 Grammar Syntax](https://github.com/antlr/antlr4/blob/master/doc/index.md) to describe elements of the Elara Language.
